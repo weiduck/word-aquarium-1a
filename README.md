@@ -30,6 +30,6 @@
 - 第一到第七課：注音、部首、筆畫、解釋照南一教師手冊各課「識字教學」表；子、的、們、麼、呢、了照手冊標輕聲。
 - 數字遊戲、魔法文字：手冊這兩篇不在公開檔案裡，注音、部首、筆畫依教育部國語小字典。
 - 每課第一個詞例照手冊，其餘詞例和填空句是自編的。
-- 筆順動畫：Hanzi Writer（hanzi-writer-data），92 字都有筆順資料。
+- 筆順動畫：Hanzi Writer 播放器，字形和筆順用教育部標準字體（g0v/zh-stroke-data，CC BY-SA 3.0 TW），跟課本一致；92 字都有。
 
 姊妹版：[國語四上（翰林）](https://weiduck.github.io/word-aquarium-4a/)｜[國語六上（南一）](https://weiduck.github.io/word-aquarium-6a/)
